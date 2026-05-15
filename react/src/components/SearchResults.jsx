@@ -23,6 +23,7 @@ export default function SearchResults() {
       const data = await client.fetch(query, { term: `*${q}*` })
       setResults(data)
       setLoading(false)
+      console.log(data)
     }
     fetchResults()
   }, [q])

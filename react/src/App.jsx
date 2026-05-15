@@ -41,7 +41,7 @@ function App() {
         <Route path="/list/:id" element={<List />} />
         <Route path="/products/new" element={<NewProduct loggedInUser={loggedInUser} />} />
         <Route path="/search" element={<SearchResults />} />
-        <Route path="*" element={<Show404 />} />
+        <Route path="*" element={<Show404 />} /> 
       </Route>
     </Routes>
   )
