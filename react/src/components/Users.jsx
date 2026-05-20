@@ -12,7 +12,9 @@ export default function Users() {
       }`
       const result = await client.fetch(query)
       setUsers(result)
+      console.log(result)
     }
+    
     fetchUsers()
   }, [])
 

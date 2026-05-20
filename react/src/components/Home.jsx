@@ -10,11 +10,11 @@ export default function Home() {
     const fetchProducts = async () => {
       const query = `{
         "forSale": *[_type == "product" && status == "active" && listingType == "sale"]
-          | order(_createdAt desc)[0...5]{
+          | order(_createdAt desc)[0...15]{
             _id, title, price
           },
         "forTrade": *[_type == "product" && status == "active" && listingType == "trade"]
-          | order(_createdAt desc)[0...5]{
+          | order(_createdAt desc)[0...8]{
             _id, title, tradeWish
           }
       }`

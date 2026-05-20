@@ -34,6 +34,7 @@ export default function Product() {
       }`
       const result = await client.fetch(query, { id })
       setProduct(result)
+      console.log(result)
     }
     fetchProduct()
   }, [id])

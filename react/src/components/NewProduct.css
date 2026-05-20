@@ -19,6 +19,7 @@
   border-radius: 4px;
   background: #fff;
   box-sizing: border-box;
+  color: black;
 }
 
 .product-form input[type="text"]:focus,
